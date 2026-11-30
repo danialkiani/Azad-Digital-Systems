@@ -1,3 +1,2 @@
-# app-ads.txt for azaddigitalsystems.com
-# Paste the one-line AdMob entry below when supplied, e.g.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# app-ads.txt for azaddigitalsystems.com (Azad Digital Systems Ltd)
+google.com, pub-7876582496254832, DIRECT, f08c47fec0942fa0
