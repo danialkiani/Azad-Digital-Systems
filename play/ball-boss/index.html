@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ball Boss: Trailer and Playable Demo | Azad Digital Systems</title>
+<meta name="description" content="Watch the Ball Boss gameplay trailer and play the browser version: roll, merge matching number balls, pick smart maths gates and beat the Boss Ball.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../img/bb-icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,700;0,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+body{background:#120C2E}
+.bb h1,.bb h2{font-family:'Poppins',sans-serif;font-weight:800}
+.hero{text-align:center;padding:120px 0 40px;background:radial-gradient(circle at 80% 10%,rgba(255,79,163,.35),transparent 45%),linear-gradient(160deg,#3A1680,#5B1E8C 45%,#120C2E)}
+.store{font-family:'Poppins';font-style:italic;font-weight:900;font-size:clamp(2.4rem,5vw,3.6rem);background:linear-gradient(180deg,#fff,#FFE07A 50%,#FF8A3D);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.05}
+.tagline{font-family:'Poppins';color:#33E1FF;font-weight:700;letter-spacing:.05em;margin:8px 0 14px}
+.lead{color:#e6defc;font-size:1.08rem;max-width:760px;margin:0 auto}
+.frame{position:relative;width:min(100%,1100px);max-width:1100px;margin:26px auto 0;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 80px -30px #000,0 0 60px -12px rgba(255,200,61,.45)}
+.frame video,.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.sec{padding:50px 0}
+.sec h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 0}
+.meta span{padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);font-size:.85rem}
+.row{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.fsbtn{font:600 .95rem Inter,sans-serif;color:#fff;background:linear-gradient(135deg,#FF4FA3,#7B3FF2);border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+.how{color:#cfc6ee;font-size:.95rem;max-width:1100px;margin:14px auto 0}
+.how b{color:#FFE07A}
+</style>
+</head>
+<body class="bb">
+<header class="nav scrolled"><div class="wrap">
+  <a href="../../index.html" class="brand"><svg class="logo" viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#33E1FF"/><stop offset=".5" stop-color="#7C5CFF"/><stop offset="1" stop-color="#FF4FA3"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lg)"/><path d="M32 13 49 51h-9l-3.4-8H27.4L24 51h-9Zm0 15-3 8h6Z" fill="#fff"/></svg><span>Azad<small>Digital Systems</small></span></a>
+  <a href="../../index.html#portfolio" class="btn btn-ghost btn-sm" style="display:inline-flex">← All products</a>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="store">Ball Boss</div>
+    <div class="tagline">MERGE · ROLL · BEAT THE BOSS</div>
+    <p class="lead">A fast, colourful 3D runner where you roll a number ball and merge matching numbers to double it: 2 + 2 = 4, 4 + 4 = 8, all the way to billions. Pick the smartest maths gate, smash walls, fill FEVER mode and knock out the giant Boss Ball.</p>
+    <div class="meta"><span>Browser · desktop &amp; mobile</span><span>HTML5 / WebGL</span><span>Loads instantly (~0.23 MB)</span><span>Casual · Arcade · Maths</span></div>
+    <div class="frame"><video src="trailer.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="row"><h2>Play it now</h2><button class="fsbtn" id="fs" type="button">Full screen ⛶</button></div>
+    <div class="frame" id="gameFrame"><iframe src="game.html" title="Ball Boss: playable game" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+    <p class="how"><b>How to play:</b> click or press <b>Space</b> to throw. Steer with the <b>arrow keys</b> or by dragging. Flick up or press <b>Space</b> to jump. Roll into the same number to merge, and be bigger than the Boss Ball at the end.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom" style="border:0;padding-top:0">
+      <span>© 2026 Azad Digital Systems Ltd · <a href="../../ball-boss/privacy/index.html">Privacy policy</a> · <a href="../../products/ball-boss/index.html">About Ball Boss</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+document.getElementById('fs').onclick=()=>{const f=document.getElementById('gameFrame');(f.requestFullscreen||f.webkitRequestFullscreen||function(){}).call(f);};
+</script>
+</body>
+</html>
