@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Play Poppi Blocks: Block Puzzle | Azad Digital Systems</title>
+<meta name="description" content="Play Poppi Blocks free in your browser. Drop candy blocks, clear lines and chain combos.">
+<link rel="icon" href="../../poppi-blocks/media/icon-512.png">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#2A1650}
+body{display:flex;align-items:center;justify-content:center;gap:4vw;background:radial-gradient(circle at 50% 40%,#7B3FA8 0%,#4A2490 40%,#2A1650 80%,#140a2a 100%);font-family:system-ui,sans-serif}
+#frame{height:100vh;height:100dvh;aspect-ratio:9/17;max-width:100vw;border:0;display:block;background:#2A1650}
+.side{color:#fff;text-align:center;max-width:22vw}
+.side img{width:60%;max-width:200px;border-radius:22%;box-shadow:0 12px 24px -8px rgba(0,0,0,.5)}
+.side h1{font-size:clamp(18px,2vw,30px);margin:14px 0 4px}
+.side p{font-weight:700;font-size:clamp(13px,1.2vw,18px);margin:10px 0;line-height:1.5}
+.side a{display:inline-block;margin-top:6px;padding:12px 20px;border-radius:999px;background:#fff;color:#2A1650;font-weight:800;text-decoration:none;border:3px solid #2A1650}
+@media (min-aspect-ratio:3/4){#frame{border-radius:28px;height:calc(100dvh - 32px);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 10px #1C0F3A}}
+@media (max-aspect-ratio:3/4){.side{display:none}#frame{width:100vw;height:100dvh;aspect-ratio:auto}}
+@media (max-width:1100px){.side.r{display:none}}
+</style>
+</head>
+<body>
+<div class="side l"><img src="../../poppi-blocks/media/icon-512.png" alt="Poppi Blocks"><h1>Poppi Blocks</h1><p>Drop candy blocks, clear lines and help Pip find the way home!</p></div>
+<iframe id="frame" src="game/" title="Poppi Blocks: Block Puzzle" allow="autoplay; fullscreen"></iframe>
+<div class="side r"><p>How to play</p><p style="font-weight:500">🖱️ Drag a piece onto the board<br>🧱 Fill a row or column to clear it<br>✨ Chain clears for combos<br>⭐ Beat each level's goal</p><a href="https://play.google.com/store/apps/details?id=com.azaddigitalsystems.poppiblocks">Get it on Google Play</a><p style="font-size:12px"><a style="all:unset;cursor:pointer;text-decoration:underline" href="../../products/poppi-blocks/">About the game</a></p></div>
+<script>document.getElementById('frame').addEventListener('load',function(){try{this.contentWindow.focus()}catch(e){}});</script>
+</body>
+</html>
