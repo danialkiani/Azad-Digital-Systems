@@ -4941,7 +4941,7 @@ g3affine = function () {
   const cw = G3.cv.width || cv.width, ch = G3.cv.height || cv.height, dpr = view.dpr || 1;
   const hudTop = 150 * dpr, hudBot = 120 * dpr, focalY = ch * 0.56;
   // scale: ~300 world units across the screen at zoom 1 (Burger Please-like closeness)
-  const sPlay = (cw / 300) * G3.zu;
+  const sPlay = (Math.min(cw, ch * 0.46) / 300) * G3.zu;
   const vMin = -70, vMax = 800 * G3.SQ, uMin = -40, uMax = WW + 40;
   const sFit = Math.min(cw / (uMax - uMin), (ch - hudTop - hudBot) / (vMax - vMin));
   const S3 = sPlay + (sFit - sPlay) * zoomK;
