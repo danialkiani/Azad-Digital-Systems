@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.azaddigitalsystems.poppiblocks",
-        "sha256_cert_fingerprints": ["42:1B:FE:AD:51:C9:77:25:AC:75:99:0B:F4:B7:3C:8E:EB:00:9E:28:F8:D2:D7:EB:16:6F:5C:8E:12:60:5C:FF"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.azaddigitalsystems.poppiblocks",
+    "sha256_cert_fingerprints": [
+      "EC:A7:6A:FF:12:B7:56:D8:D8:4C:B7:28:0C:01:45:21:62:7B:9B:82:AF:09:0F:26:DE:DC:39:9E:B6:67:9F:F0",
+      "42:1B:FE:AD:51:C9:77:25:AC:75:99:0B:F4:B7:3C:8E:EB:00:9E:28:F8:D2:D7:EB:16:6F:5C:8E:12:60:5C:FF"
+    ]
+  }
+}]
