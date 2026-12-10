@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "note": "Subscription companies added after the app was built. Plain words only; matched as whole words, any case. Add new AI tools and services here and redeploy the website: every installed app picks them up within a week.",
+  "companies": [
+    { "name": "Genspark", "category": "software", "match": ["GENSPARK"] },
+    { "name": "Higgsfield", "category": "software", "match": ["HIGGSFIELD"] },
+    { "name": "Krea", "category": "software", "match": ["KREA AI", "KREA.AI"] },
+    { "name": "Udio", "category": "music", "match": ["UDIO"] },
+    { "name": "Napkin AI", "category": "software", "match": ["NAPKIN AI", "NAPKIN.AI"] },
+    { "name": "Windsurf", "category": "software", "match": ["WINDSURF", "CODEIUM"] },
+    { "name": "Raycast", "category": "software", "match": ["RAYCAST"] },
+    { "name": "Superhuman", "category": "software", "match": ["SUPERHUMAN"] }
+  ]
+}
