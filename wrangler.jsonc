@@ -1,0 +1,8 @@
+{
+  // Static site served from the repository root (Cloudflare Workers Builds).
+  // Pinned so that framework auto-detection never mistakes a sub-folder build for an app.
+  "name": "azad-digital-systems",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." }
+}
